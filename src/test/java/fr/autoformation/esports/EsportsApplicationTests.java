@@ -1,0 +1,13 @@
+package fr.autoformation.esports;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.context.annotation.Import;
+
+@SpringBootTest
+@Import(PostgreSQLTestConfiguration.class)
+class EsportsApplicationTests {
+  @Test
+  void contextLoads() {
+  }
+}
